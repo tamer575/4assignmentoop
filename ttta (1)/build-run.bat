@@ -1,0 +1,1 @@
+mvn clean package && cls && java -jar target/ttta-1.0-SNAPSHOT.jar
